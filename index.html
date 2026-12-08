@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sales-to-Cash Operations System | Proposal for ABC Company</title>
+  <meta name="description" content="One web system for ABC Company's quotations, sales orders, projects, billing, invoices, payments and commission. Proposal, screens, rollout plan and next steps.">
+  <meta name="theme-color" content="#14231c">
+  <meta property="og:title" content="Sales-to-Cash Operations System for ABC Company">
+  <meta property="og:description" content="Quote it once. Bill, invoice and collect it from the same record.">
+  <meta property="og:image" content="assets/img/dashboard.webp">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="ABC Company, back to top">
+        <img src="assets/img/logo.png" alt="" width="32" height="32">
+        <span>ABC Company</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#problem">Why change</a></li>
+          <li><a href="#flow">How it works</a></li>
+          <li><a href="#tour">Screens</a></li>
+          <li><a href="#controls">Controls</a></li>
+          <li><a href="#rollout">Rollout</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+        <a class="btn btn-solid btn-small" href="#start" data-demo-link>Book a demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-for">A proposal for ABC Company</p>
+          <h1 id="hero-title">Quote it once. Bill it, invoice it and collect it from the same record.</h1>
+          <p class="lede">A web system that carries every deal from quotation to collected payment, so sales, operations and accounting work from one set of numbers instead of three spreadsheets.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#start" data-demo-link>Book a demo</a>
+            <a class="btn btn-ghost" href="#tour">See the screens</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>Already in daily use</strong> at a project-based contracting business</li>
+            <li><strong>Live in about 6 weeks</strong> with your branding and data</li>
+            <li><strong>Nothing to install</strong>: runs in the browser</li>
+          </ul>
+        </div>
+
+        <figure class="trail" aria-label="One deal shown as five linked documents, each with the same amount, ending in a paid receipt">
+          <ol class="trail-docs">
+            <li class="doc" style="--i:0">
+              <span class="doc-kind">Quotation</span>
+              <span class="doc-line"><span class="doc-no">Q-2026-0001</span><span class="doc-amt">₱640,000.00</span></span>
+              <span class="doc-client">Northwind Foods Corp.</span>
+              <span class="doc-rule" aria-hidden="true"></span>
+              <span class="doc-total"><span>Total</span> ₱640,000.00</span>
+            </li>
+            <li class="doc" style="--i:1">
+              <span class="doc-kind">Sales order</span>
+              <span class="doc-line"><span class="doc-no">SO-2026-0001</span><span class="doc-amt">₱640,000.00</span></span>
+              <span class="doc-client">Northwind Foods Corp.</span>
+              <span class="doc-rule" aria-hidden="true"></span>
+              <span class="doc-total"><span>Total</span> ₱640,000.00</span>
+            </li>
+            <li class="doc" style="--i:2">
+              <span class="doc-kind">Billing</span>
+              <span class="doc-line"><span class="doc-no">BL-2026-0001</span><span class="doc-amt">₱640,000.00</span></span>
+              <span class="doc-client">Northwind Foods Corp.</span>
+              <span class="doc-rule" aria-hidden="true"></span>
+              <span class="doc-total"><span>Total</span> ₱640,000.00</span>
+            </li>
+            <li class="doc" style="--i:3">
+              <span class="doc-kind">Invoice</span>
+              <span class="doc-line"><span class="doc-no">No. 1001</span><span class="doc-amt">₱640,000.00</span></span>
+              <span class="doc-client">Northwind Foods Corp.</span>
+              <span class="doc-rule" aria-hidden="true"></span>
+              <span class="doc-total"><span>Total</span> ₱640,000.00</span>
+            </li>
+            <li class="doc doc-last" style="--i:4">
+              <span class="doc-kind">Official receipt</span>
+              <span class="doc-line"><span class="doc-no">OR-5201</span><span class="doc-amt">₱640,000.00</span></span>
+              <span class="doc-client">Northwind Foods Corp.</span>
+              <span class="doc-rule" aria-hidden="true"></span>
+              <span class="doc-total"><span>Total</span> ₱640,000.00</span>
+              <span class="stamp" aria-hidden="true">Paid</span>
+            </li>
+          </ol>
+          <figcaption>The same amount on every document, because each one is built from the one before it. Sample data.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="section" id="problem" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="problem-title">When every team keeps its own spreadsheet, nobody can say what is still owed</h2>
+          <p>How much have we contracted, billed, invoiced and collected? It should take seconds to answer. Today it usually takes a month-end.</p>
+        </div>
+        <div class="compare" role="table" aria-label="Problems with spreadsheets and how the system handles each">
+          <div class="compare-row compare-head" role="row">
+            <span role="columnheader">With separate spreadsheets</span>
+            <span role="columnheader">With one connected system</span>
+          </div>
+          <div class="compare-row" role="row">
+            <span role="cell">Quotations, sales orders and invoices are typed separately, so amounts and descriptions drift apart.</span>
+            <span role="cell">Each document is created from the one before it, using the same line items.</span>
+          </div>
+          <div class="compare-row" role="row">
+            <span role="cell">Work gets finished but never billed, or billed but never invoiced.</span>
+            <span role="cell">The dashboard shows every sales order's stage and flags the ones that are stuck.</span>
+          </div>
+          <div class="compare-row" role="row">
+            <span role="cell">Receivables are rebuilt by hand at month-end, and aging is guesswork.</span>
+            <span role="cell">Receivables and aging update as payments are recorded.</span>
+          </div>
+          <div class="compare-row" role="row">
+            <span role="cell">Commissions are computed in a side file and disputed.</span>
+            <span role="cell">Commission is earned on collection and computed per sales order.</span>
+          </div>
+          <div class="compare-row" role="row">
+            <span role="cell">There is no record of who changed a figure, or when.</span>
+            <span role="cell">Every significant action is written to an audit log.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLOW -->
+    <section class="section section-ink" id="flow" aria-labelledby="flow-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="flow-title">Every deal follows the same six steps</h2>
+          <p>A quotation's line items carry through to the sales order, billing, invoice and payment, so totals reconcile to the centavo. Two approval gates stop unapproved quotes from becoming orders, and unapproved orders from being billed.</p>
+        </div>
+        <ol class="flow">
+          <li class="flow-step">
+            <h3>Quotation</h3>
+            <p>Scope of work and priced line items</p>
+          </li>
+          <li class="flow-gate" aria-label="Approval required">Approval</li>
+          <li class="flow-step">
+            <h3>Sales order</h3>
+            <p>SO number and client PO</p>
+          </li>
+          <li class="flow-gate" aria-label="Approval required">Approval</li>
+          <li class="flow-step">
+            <h3>Project</h3>
+            <p>Schedule, crew and completion papers</p>
+          </li>
+          <li class="flow-step">
+            <h3>Billing</h3>
+            <p>Down payment, progress, retention or final</p>
+          </li>
+          <li class="flow-step">
+            <h3>Invoice</h3>
+            <p>VAT and withholding tax worked out</p>
+          </li>
+          <li class="flow-step">
+            <h3>Payment</h3>
+            <p>Official receipt, check, transfer or online</p>
+          </li>
+        </ol>
+        <p class="flow-foot">The dashboard, receivables, commission and reports all read from these same records, so there is nothing to rebuild at month-end.</p>
+      </div>
+    </section>
+
+    <!-- TOUR -->
+    <section class="section" id="tour" aria-labelledby="tour-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="tour-title">Look around the system</h2>
+          <p>These screens come from the working system, loaded with sample data under the ABC Company name. Client names and amounts are illustrative.</p>
+        </div>
+
+        <div class="tour">
+          <div class="tour-tabs" role="tablist" aria-label="System areas">
+            <button role="tab" id="tab-dashboard" aria-controls="panel-dashboard" aria-selected="true">Dashboard</button>
+            <button role="tab" id="tab-quotes" aria-controls="panel-quotes" aria-selected="false" tabindex="-1">Quotations</button>
+            <button role="tab" id="tab-so" aria-controls="panel-so" aria-selected="false" tabindex="-1">Sales orders</button>
+            <button role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1">Projects</button>
+            <button role="tab" id="tab-billing" aria-controls="panel-billing" aria-selected="false" tabindex="-1">Billing and invoices</button>
+            <button role="tab" id="tab-payments" aria-controls="panel-payments" aria-selected="false" tabindex="-1">Payments and receivables</button>
+            <button role="tab" id="tab-clients" aria-controls="panel-clients" aria-selected="false" tabindex="-1">Clients</button>
+            <button role="tab" id="tab-commission" aria-controls="panel-commission" aria-selected="false" tabindex="-1">Commission and reports</button>
+            <button role="tab" id="tab-admin" aria-controls="panel-admin" aria-selected="false" tabindex="-1">Administration</button>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" tabindex="0">
+            <div class="tour-text">
+              <h3>See where the money is right now</h3>
+              <p>The dashboard tracks four amounts: contracted, billed, invoiced and collected. Every sales order has its own row showing how far it has moved and where it is stuck, with a link straight to the step that needs action.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/dashboard.webp" width="1600" height="1000" alt="Dashboard showing contracted, billed, invoiced and collected totals and a sales order tracker" loading="lazy" decoding="async"><figcaption>Dashboard</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-quotes" aria-labelledby="tab-quotes" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Quotations with a real scope of work</h3>
+              <p>Sales staff build quotations with a technical scope of work and priced line items, then submit them for approval. Status chips show drafts, pending approvals, approved and rejected quotes at a glance.</p>
+              <p>An approved quotation becomes a sales order in one step, without retyping.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/quotations.webp" width="1600" height="1000" alt="Quotation list with approval status for each quote" loading="lazy" decoding="async"><figcaption>Quotation list with approval status</figcaption></figure>
+              <div class="shot-thumbs">
+                <button type="button" aria-pressed="true" data-src="assets/img/quotations.webp" data-alt="Quotation list with approval status for each quote" data-caption="Quotation list with approval status"><img src="assets/img/quotations.webp" alt="" width="160" height="100" loading="lazy"><span>Quotation list</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/quotation-detail.webp" data-alt="Approved quotation detail with a button to convert it into a sales order" data-caption="Approved quotation, ready to convert into a sales order"><img src="assets/img/quotation-detail.webp" alt="" width="160" height="100" loading="lazy"><span>Quotation detail</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-so" aria-labelledby="tab-so" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Sales orders with a second approval</h3>
+              <p>An approved quotation becomes a sales order with its own SO number. Orders go through a second approval before they can be billed. The list shows payment status and the current stage of each order.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/sales-orders.webp" width="1600" height="1000" alt="Sales order list with stage and payment status" loading="lazy" decoding="async"><figcaption>Sales order list</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Schedule and track the work</h3>
+              <p>Operations schedules each job, assigns personnel and tracks completion documents such as certificates and as-built drawings. Status filters show what is for scheduling, ongoing or done.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/project-execution.webp" width="1600" height="1000" alt="Project execution board with status filters" loading="lazy" decoding="async"><figcaption>Project execution board</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-billing" aria-labelledby="tab-billing" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Bill against the order, invoice from the billing</h3>
+              <p>Billings are raised against the sales order's line items, as down-payment, progress, retention or final billings. Invoices are issued from billings with VAT and withholding-tax breakdowns.</p>
+              <p>Each invoice shows what has been paid and what is still due.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/invoices.webp" width="1600" height="1000" alt="Invoice list with paid amounts and balances" loading="lazy" decoding="async"><figcaption>Invoice list with paid amounts and balances</figcaption></figure>
+              <div class="shot-thumbs">
+                <button type="button" aria-pressed="true" data-src="assets/img/invoices.webp" data-alt="Invoice list with paid amounts and balances" data-caption="Invoice list with paid amounts and balances"><img src="assets/img/invoices.webp" alt="" width="160" height="100" loading="lazy"><span>Invoices</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/billing.webp" data-alt="Billing list" data-caption="Billing list"><img src="assets/img/billing.webp" alt="" width="160" height="100" loading="lazy"><span>Billings</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-payments" aria-labelledby="tab-payments" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Record payments, watch receivables age</h3>
+              <p>Payments are recorded against invoices by official receipt number, method and bank reference, including online payments. Receivables show what is outstanding, how overdue it is, and the aging by bucket.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/receivables.webp" width="1600" height="1000" alt="Accounts receivable with aging buckets" loading="lazy" decoding="async"><figcaption>Accounts receivable with aging</figcaption></figure>
+              <div class="shot-thumbs">
+                <button type="button" aria-pressed="true" data-src="assets/img/receivables.webp" data-alt="Accounts receivable with aging buckets" data-caption="Accounts receivable with aging"><img src="assets/img/receivables.webp" alt="" width="160" height="100" loading="lazy"><span>Receivables</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/payments.webp" data-alt="Payments recorded against invoices" data-caption="Payments"><img src="assets/img/payments.webp" alt="" width="160" height="100" loading="lazy"><span>Payments</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-clients" aria-labelledby="tab-clients" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Everything about a client in one profile</h3>
+              <p>Each client has a profile with tax details, billing contacts, linked sales orders and internal notes.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/client-profile.webp" width="1600" height="1000" alt="Client profile with billing contact and linked sales orders" loading="lazy" decoding="async"><figcaption>Client profile</figcaption></figure>
+              <div class="shot-thumbs">
+                <button type="button" aria-pressed="true" data-src="assets/img/client-profile.webp" data-alt="Client profile with billing contact and linked sales orders" data-caption="Client profile"><img src="assets/img/client-profile.webp" alt="" width="160" height="100" loading="lazy"><span>Client profile</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/clients.webp" data-alt="Client list" data-caption="Client list"><img src="assets/img/clients.webp" alt="" width="160" height="100" loading="lazy"><span>Client list</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-commission" aria-labelledby="tab-commission" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Commission on collection, reports that reconcile</h3>
+              <p>Sales commission is earned only when the contract amount is collected, computed per sales order and tracked through payout. Reports reconcile the flow by period and compare collections year on year.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/commission.webp" width="1600" height="1000" alt="Commission ledger per sales order" loading="lazy" decoding="async"><figcaption>Commission ledger</figcaption></figure>
+              <div class="shot-thumbs">
+                <button type="button" aria-pressed="true" data-src="assets/img/commission.webp" data-alt="Commission ledger per sales order" data-caption="Commission ledger"><img src="assets/img/commission.webp" alt="" width="160" height="100" loading="lazy"><span>Commission</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/reports.webp" data-alt="Flow reconciliation report" data-caption="Flow reconciliation report"><img src="assets/img/reports.webp" alt="" width="160" height="100" loading="lazy"><span>Reports</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-panel" role="tabpanel" id="panel-admin" aria-labelledby="tab-admin" tabindex="0" hidden>
+            <div class="tour-text">
+              <h3>Users, permissions and settings</h3>
+              <p>Administrators manage users and their permissions, review the audit log, and set company details, numbering, tax rates and print templates.</p>
+              <p>Each user signs in with their own account. New sign-ups wait for an administrator's approval.</p>
+            </div>
+            <div class="shots" data-shots>
+              <figure class="shot-main"><img src="assets/img/users.webp" width="1600" height="1000" alt="User management with a permissions matrix" loading="lazy" decoding="async"><figcaption>User management and permissions</figcaption></figure>
+              <div class="shot-thumbs">
+                <button type="button" aria-pressed="true" data-src="assets/img/users.webp" data-alt="User management with a permissions matrix" data-caption="User management and permissions"><img src="assets/img/users.webp" alt="" width="160" height="100" loading="lazy"><span>Users</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/audit-log.webp" data-alt="Audit log of user actions" data-caption="Audit log"><img src="assets/img/audit-log.webp" alt="" width="160" height="100" loading="lazy"><span>Audit log</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/settings.webp" data-alt="Company settings" data-caption="Company settings"><img src="assets/img/settings.webp" alt="" width="160" height="100" loading="lazy"><span>Settings</span></button>
+                <button type="button" aria-pressed="false" data-src="assets/img/sign-in.webp" data-alt="Sign-in page" data-caption="Sign-in page"><img src="assets/img/sign-in.webp" alt="" width="160" height="100" loading="lazy"><span>Sign-in</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINTED DOCUMENTS -->
+    <section class="section section-paper" id="documents" aria-labelledby="docs-title">
+      <div class="wrap docs-grid">
+        <div class="section-head">
+          <h2 id="docs-title">Documents your clients receive, in your letterhead</h2>
+          <p>Quotations print with numbered sections for scope, price and terms, plus signature blocks. Billing statements show line items, payments to date and the outstanding balance.</p>
+          <p>Logo, footer, signatory and font sizes are set once in Settings.</p>
+        </div>
+        <div class="sheets">
+          <button class="sheet sheet-a" type="button" data-zoom="assets/img/print-quotation.webp" data-alt="Printed quotation with scope of work, price and terms">
+            <img src="assets/img/print-quotation.webp" width="1076" height="1522" alt="Printed quotation with scope of work, price and terms" loading="lazy" decoding="async">
+            <span class="sheet-label">Quotation</span>
+          </button>
+          <button class="sheet sheet-b" type="button" data-zoom="assets/img/print-billing-statement.webp" data-alt="Printed billing statement with payments and outstanding balance">
+            <img src="assets/img/print-billing-statement.webp" width="1076" height="1152" alt="Printed billing statement with payments and outstanding balance" loading="lazy" decoding="async">
+            <span class="sheet-label">Billing statement</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTROLS -->
+    <section class="section" id="controls" aria-labelledby="controls-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="controls-title">Access is enforced in the database, not only on screen</h2>
+          <p>A user cannot read or change records their role does not allow, even by working around the interface.</p>
+        </div>
+        <dl class="controls">
+          <div><dt>Roles and permissions</dt><dd>View, create, update, delete and approve rights per module and per role, with per-user overrides.</dd></div>
+          <div><dt>Account approval</dt><dd>New sign-ups stay pending until an administrator activates them.</dd></div>
+          <div><dt>Approval gates</dt><dd>Quotations and sales orders each need approval before moving on.</dd></div>
+          <div><dt>Restricted actions</dt><dd>Cancelling, deleting and changing commission rates are limited to the super administrator.</dd></div>
+          <div><dt>Audit log</dt><dd>Every significant action is recorded with user, time and detail.</dd></div>
+          <div><dt>Password policy</dt><dd>At least 12 characters with mixed character types. Changing a password signs out other devices.</dd></div>
+          <div><dt>Document numbering</dt><dd>Quotation, SO, billing and invoice numbers are issued by the database, so there are no duplicates.</dd></div>
+          <div><dt>Data export</dt><dd>Records export to CSV, and a full backup can be downloaded from Settings.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ROLLOUT -->
+    <section class="section section-tint" id="rollout" aria-labelledby="rollout-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="rollout-title">Live in about six weeks</h2>
+          <p>Five phases from signed agreement to go-live. Durations are a proposed baseline and can be adjusted.</p>
+        </div>
+        <ol class="rollout">
+          <li style="--from:1;--to:2">
+            <span class="weeks">Week 1</span>
+            <h3>Discovery</h3>
+            <p>Walk through ABC Company's current quotation, billing and collection process. Confirm categories, sales accounts, numbering formats, tax settings and approval rules.</p>
+          </li>
+          <li style="--from:2;--to:4">
+            <span class="weeks">Weeks 2 to 3</span>
+            <h3>Setup and branding</h3>
+            <p>Create ABC Company's own cloud database and hosting. Apply the logo, letterhead, print templates, roles and permissions.</p>
+          </li>
+          <li style="--from:3;--to:5">
+            <span class="weeks">Weeks 3 to 4</span>
+            <h3>Data migration</h3>
+            <p>Import clients and open sales orders from existing spreadsheets with the bulk importer. Reconcile opening receivables.</p>
+          </li>
+          <li style="--from:4;--to:6">
+            <span class="weeks">Weeks 4 to 5</span>
+            <h3>Training and parallel run</h3>
+            <p>Train sales, operations and accounting users by role. Run the system alongside the current process for one billing cycle.</p>
+          </li>
+          <li style="--from:6;--to:7">
+            <span class="weeks">Week 6 onward</span>
+            <h3>Go-live and support</h3>
+            <p>Switch over fully, followed by a support period for fixes and adjustments.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="pricing-title">Investment</h2>
+          <p>Pricing comes in two parts: a one-time setup fee and a monthly subscription for hosting, maintenance and support. Amounts are confirmed after discovery.</p>
+        </div>
+        <div class="prices">
+          <article class="price">
+            <h3>One-time setup</h3>
+            <p class="price-amt">To be confirmed</p>
+            <ul>
+              <li>Discovery workshop</li>
+              <li>Branding and print templates</li>
+              <li>Roles and permissions</li>
+              <li>Data migration</li>
+              <li>Role-based training</li>
+            </ul>
+          </article>
+          <article class="price price-main">
+            <h3>Monthly subscription</h3>
+            <p class="price-amt">To be confirmed <small>per month</small></p>
+            <ul>
+              <li>Cloud database and hosting</li>
+              <li>Backups</li>
+              <li>Updates</li>
+              <li>Support</li>
+            </ul>
+          </article>
+          <article class="price">
+            <h3>Customization</h3>
+            <p class="price-amt">Quoted per request</p>
+            <ul>
+              <li>New modules</li>
+              <li>Additional reports</li>
+              <li>Integrations beyond the standard system</li>
+            </ul>
+          </article>
+        </div>
+        <p class="terms"><strong>Proposed terms.</strong> 50% of the setup fee on signing, 50% at go-live. The subscription starts at go-live. Amounts in Philippine pesos, exclusive of VAT unless stated.</p>
+      </div>
+    </section>
+
+    <!-- START -->
+    <section class="section section-ink start" id="start" aria-labelledby="start-title">
+      <div class="wrap start-grid">
+        <div>
+          <h2 id="start-title">Getting started takes three steps</h2>
+          <ol class="steps">
+            <li>Book a live demo with your sales, operations and accounting leads.</li>
+            <li>Share a sample of current quotations, invoices and your receivables file for the discovery review.</li>
+            <li>Confirm scope and pricing, then sign the agreement to start setup.</li>
+          </ol>
+        </div>
+        <div class="start-card">
+          <h3>Book a demo</h3>
+          <p>Pick a time that works for your team. The demo runs about 45 minutes in a browser, with your questions answered on the spot.</p>
+          <a class="btn btn-solid btn-wide" href="#" data-demo-link data-mail>Email to book a demo</a>
+          <p class="start-contact" data-contact></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Proposal prepared for ABC Company. Screens show sample data.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+    <form method="dialog"><button class="lightbox-close" aria-label="Close">×</button></form>
+    <img src="" alt="">
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
